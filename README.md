@@ -1,3 +1,11 @@
+<img
+  align="center"
+  width="100%"
+  height="10%"
+  src="[https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTA4bWw2b2Y3cXgxZ2NhMWx0Njk2bXNkNTU2YjM0emlmZ3Y4N3hjdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xR0GoNL56iP7AFyR92/giphy.gif](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTQ3c3hsODBmaHdib2Jkd201M3cwcmtqODd5OGtncmh0Njdsajd3MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/DHYNyjAqrqkzm/giphy.gif)"
+/>
+<h1 align="center">Hi 👋, I'm Heramb </h1>
+
 # 💫 About Me:
 🔭 I’m currently working on Treasure Hunt<br>👯 I’m looking to collaborate on Open-source projects related to AI, embedded systems, or full-stack web development<br>🤝 I’m looking for help with Advanced problem-solving strategies in DSA and algorithms<br>🌱 I’m currently learning App Development<br>💬 Ask me about Java<br>⚡ Fun Fact: I still debug my code like I’m defusing a bomb—one wrong move, and everything blows up.
 

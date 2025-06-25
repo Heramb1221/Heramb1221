@@ -2,7 +2,7 @@
   align="center"
   width="100%"
   height="10%"
-  src="[https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTA4bWw2b2Y3cXgxZ2NhMWx0Njk2bXNkNTU2YjM0emlmZ3Y4N3hjdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xR0GoNL56iP7AFyR92/giphy.gif](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTQ3c3hsODBmaHdib2Jkd201M3cwcmtqODd5OGtncmh0Njdsajd3MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/DHYNyjAqrqkzm/giphy.gif)"
+  src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTA4bWw2b2Y3cXgxZ2NhMWx0Njk2bXNkNTU2YjM0emlmZ3Y4N3hjdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xR0GoNL56iP7AFyR92/giphy.gif"
 />
 <h1 align="center">Hi 👋, I'm Heramb </h1>
 

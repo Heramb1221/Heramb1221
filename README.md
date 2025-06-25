@@ -1,8 +1,8 @@
 <img
   align="center"
-  width="100px"
-  height="100px"
-  src=https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTl5ZnVlOWlyenJqM29xYWFodGdjdTRmZ3k3czY0dWFsbm55dzlhbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/10ZpyYs0OvVlnO/giphy.gif
+  width="100%"
+  height="10%"
+  src=https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MWdpYmoxcG5rMnNvMm9wd2c1b2lxZDJvemx4aTY4dG5iYWg4OHlycyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ieJnE4pDJFESZdpzHq/giphy.gif
 />
 <h1 align="center">Hi 👋, I'm Heramb </h1>
 

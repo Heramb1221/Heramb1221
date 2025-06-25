@@ -1,7 +1,7 @@
 <img
   align="center"
-  width="100%"
-  height="500px"
+  width="100px"
+  height="100px"
   src=https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTl5ZnVlOWlyenJqM29xYWFodGdjdTRmZ3k3czY0dWFsbm55dzlhbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/10ZpyYs0OvVlnO/giphy.gif
 />
 <h1 align="center">Hi 👋, I'm Heramb </h1>

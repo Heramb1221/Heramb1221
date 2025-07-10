@@ -29,4 +29,4 @@
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Heramb1221&limit=5&theme=radical&combine_all_yearly_contributions=true)
 
-![Visitor Count](https://profile-counter.glitch.me/Heramb1221/count.svg)
+![](https://komarev.com/ghpvc/?username=Heramb1221)

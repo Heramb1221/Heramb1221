@@ -7,7 +7,7 @@
 <h1 align="center">Hi 👋, I'm Heramb </h1>
 
 # 💫 About Me:
-🔭 I’m currently working on Treasure Hunt<br>👯 I’m looking to collaborate on Open-source projects related to AI, embedded systems, or full-stack web development<br>🤝 I’m looking for help with Advanced problem-solving strategies in DSA and algorithms<br>🌱 I’m currently learning App Development<br>💬 Ask me about Java<br>⚡ Fun Fact: I still debug my code like I’m defusing a bomb—one wrong move, and everything blows up.
+🔭 I’m currently working on DSA<br>👯 I’m looking to collaborate on Open-source projects related to AI, embedded systems, or full-stack web development<br>🤝 I’m looking for help with Advanced problem-solving strategies in DSA and algorithms<br>🌱 I’m currently learning App Development<br>💬 Ask me about Java<br>⚡ Fun Fact: I still debug my code like I’m defusing a bomb—one wrong move, and everything blows up.
 
 
 ## 🌐 Socials:

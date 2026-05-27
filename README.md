@@ -1,11 +1,13 @@
 <div align="center">
 
 ```
- _   _                       _          ____  _                      _                _
-| | | | ___ _ __ __ _ _ __ _| |__      / ___|| |__   __ _ _   _  __| |___  ____ _ _ __(_)
-| |_| |/ _ \ '__/ _` | '_ (_) '_ \    | |    | '_ \ / _` | | | |/ _` / __|/ _` | '__| |
-|  _  |  __/ | | (_| | | | | | |_) |   | |___| | | | (_| | |_| | (_| \__ \ (_| | |  | |
-|_| |_|\___|_|  \__,_|_| |_|_|_.__/     \____|_| |_|\__,_|\__,_|\__,_|___/\__,_|_|  |_|
+                                                                                                                          
+,--.  ,--.                                ,--.        ,-----.,--.                        ,--.,--.                    ,--. 
+|  '--'  | ,---. ,--.--. ,--,--.,--,--,--.|  |-.     '  .--./|  ,---.  ,--,--.,--.,--. ,-|  ||  ,---.  ,--,--.,--.--.`--' 
+|  .--.  || .-. :|  .--'' ,-.  ||        || .-. '    |  |    |  .-.  |' ,-.  ||  ||  |' .-. ||  .-.  |' ,-.  ||  .--',--. 
+|  |  |  |\   --.|  |   \ '-'  ||  |  |  || `-' |    '  '--'\|  | |  |\ '-'  |'  ''  '\ `-' ||  | |  |\ '-'  ||  |   |  | 
+`--'  `--' `----'`--'    `--`--'`--`--`--' `---'      `-----'`--' `--' `--`--' `----'  `---' `--' `--' `--`--'`--'   `--' 
+                                                                                                                          
 ```
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1000&color=555555&center=true&vCenter=true&width=720&lines=Full+Stack+Developer;Next.js+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Django;Building+SaaS+products+%26+real-time+systems.;3rd+Year+Computer+Engineering+%E2%80%94+CGPA+8.93;Open+to+Internships+%26+Collaborations." alt="Typing SVG" />
@@ -311,7 +313,7 @@ On-demand fuel delivery platform — Java Spring MVC, Hibernate, MySQL, multi-ro
 
 <br/>
 
-<sub>heramb chaudhari · built with intent · powered by curiosity</sub>
+<sub>Heramb Chaudhari · built with intent · powered by curiosity</sub>
 
 &nbsp;
 

@@ -158,15 +158,16 @@ Collaborative music listening platform — synced YouTube playback across rooms 
 </td>
 <td width="50%" valign="top">
 
-**🦉 Pomowl** `[WIP]`
+**🌙 Reverie** `[WIP]`
 
-Cozy productivity companion — Pomodoro focus systems wrapped in an immersive, aesthetic UI/UX experience.
+A private emotional archive for reflection, mood tracking, AI-powered journaling, and time-locked memory capsules across web and mobile.
 
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-[![View Repo](https://img.shields.io/badge/View%20Repo-222222?style=flat-square&logo=github&logoColor=white)](https://github.com/Heramb1221/Pomowl)
+[![View Repo](https://img.shields.io/badge/View%20Repo-222222?style=flat-square&logo=github&logoColor=white)](https://github.com/Heramb1221/reverie)
 
 </td>
 </tr>

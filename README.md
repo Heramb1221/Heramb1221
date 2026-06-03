@@ -217,25 +217,6 @@ On-demand fuel delivery platform — Java Spring MVC, Hibernate, MySQL, multi-ro
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Heramb1221&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&title_color=111111&icon_color=555555&text_color=333333&bg_color=ffffff" />
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=Heramb1221&theme=default&hide_border=true&background=ffffff&ring=333333&fire=555555&currStreakLabel=111111" />
-
-<br/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heramb1221&layout=compact&theme=default&hide_border=true&include_all_commits=true&count_private=true&title_color=111111&text_color=333333&bg_color=ffffff" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/Heramb1221">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Heramb1221&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heramb1221&layout=compact&theme=tokyonight&hide_border=true"/>
-</a>
-
-<br/>
 
 <img src="https://streak-stats.demolab.com?user=Heramb1221&theme=tokyonight&hide_border=true"/>
 

@@ -49,11 +49,11 @@ $ current_build
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=light" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,nextjs,electron,tailwind&theme=light" />
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,mongodb,mysql,postgresql,firebase&theme=light" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,spring,mongodb,mysql,postgresql,prisma,&theme=light" />
 
 **Languages**
 
@@ -61,7 +61,7 @@ $ current_build
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,vercel&theme=light" />
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse,figma,vercel,aws,figma,cloudinary&theme=light" />
 
 **Currently Learning**
 

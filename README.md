@@ -28,7 +28,7 @@
 $ whoami
 
   Name    →  Heramb Chaudhari
-  Degree  →  B.E. Computer Engineering  |  3rd Year  |  CGPA: 8.93
+  Degree  →  B.E. Computer Engineering  |  4th Year  |  CGPA: 8.98
   Role    →  Full Stack Developer  —  building SaaS products & real-time systems
   Stack   →  Next.js · React · Node.js · Django · MongoDB · MySQL
   Goal    →  Land a Full Stack / SWE internship. Ship things that matter.

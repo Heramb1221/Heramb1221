@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="140" viewBox="0 0 440 140" role="img" aria-labelledby="t d">
+<title id="t">LeetCode profile: Heramb1221</title><desc id="d">LeetCode handle Heramb1221. One more problem. Just one.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10304a"/><stop offset="1" stop-color="#07141f"/></linearGradient>
+<radialGradient id="glow" cx=".12" cy="1" r=".9"><stop offset="0" stop-color="#f2a93b" stop-opacity=".2"/><stop offset="1" stop-color="#f2a93b" stop-opacity="0"/></radialGradient></defs>
+<style>.st{fill:#efe6d0;opacity:.5;animation:tw 4s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<clipPath id="c"><rect width="440" height="140" rx="16"/></clipPath>
+<rect width="440" height="140" rx="16" fill="url(#bg)"/><rect width="440" height="140" rx="16" fill="url(#glow)"/><rect x=".75" y=".75" width="438.5" height="138.5" rx="15" fill="none" stroke="#f2a93b" stroke-opacity=".28" stroke-width="1.5"/>
+<g clip-path="url(#c)"><rect width="7" height="140" fill="#FFA116"/></g>
+<text x="30" y="54" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-weight="700" font-size="26" fill="#efe6d0">LeetCode</text>
+<text x="30" y="80" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8fa9ba">@Heramb1221</text>
+<text x="30" y="116" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-style="italic" font-size="15" fill="#f2a93b">One more problem. Just one.</text>
+<circle cx="384" cy="52" r="26" fill="none" stroke="#FFA116" stroke-width="2"/>
+<circle cx="384" cy="52" r="26" fill="none" stroke="#FFA116" stroke-opacity=".6"><animate attributeName="r" values="26;38" dur="3.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="3.4s" repeatCount="indefinite"/></circle>
+<text x="384" y="57" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-weight="700" font-size="14" fill="#FFA116">LC</text>
+
+
+</svg>

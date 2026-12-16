@@ -9,18 +9,67 @@
 <a href="https://github.com/Heramb1221?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Heramb1221?style=flat-square&label=followers&labelColor=0b1c2b&color=c98a1f"></a>
 <img alt="Profile visitors" src="https://komarev.com/ghpvc/?username=Heramb1221&label=visitors&style=flat-square&labelColor=0b1c2b&color=c98a1f">
 
-<br><br>
 
-<a href="#base-camp">Base camp</a> &nbsp;&middot;&nbsp;
-<a href="#waypoints">Waypoints</a> &nbsp;&middot;&nbsp;
-<a href="#four-terrains">Four terrains</a> &nbsp;&middot;&nbsp;
-<a href="#toolkit">Toolkit</a> &nbsp;&middot;&nbsp;
-<a href="#the-arena">The arena</a> &nbsp;&middot;&nbsp;
-<a href="#observatory">Observatory</a> &nbsp;&middot;&nbsp;
-<a href="#field-notes">Field notes</a> &nbsp;&middot;&nbsp;
-<a href="#dispatch">Dispatch</a>
+<br>
 
-</div>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="#base-camp">
+        <b>01 · BASE CAMP</b>
+      </a>
+    </td>
+    <td align="center">✦</td>
+    <td align="center">
+      <a href="#waypoints">
+        <b>02 · WAYPOINTS</b>
+      </a>
+    </td>
+    <td align="center">✦</td>
+    <td align="center">
+      <a href="#four-terrains">
+        <b>03 · TERRAINS</b>
+      </a>
+    </td>
+    <td align="center">✦</td>
+    <td align="center">
+      <a href="#toolkit">
+        <b>04 · TOOLKIT</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="7">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="#the-arena">
+        <b>05 · THE ARENA</b>
+      </a>
+    </td>
+    <td align="center">✦</td>
+    <td align="center">
+      <a href="#observatory">
+        <b>06 · OBSERVATORY</b>
+      </a>
+    </td>
+    <td align="center">✦</td>
+    <td align="center">
+      <a href="#field-notes">
+        <b>07 · FIELD NOTES</b>
+      </a>
+    </td>
+    <td align="center">✦</td>
+    <td align="center">
+      <a href="#dispatch">
+        <b>08 · DISPATCH</b>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -30,36 +79,76 @@
 
 </div>
 
-<div align="center">
-<img src="assets/passport.svg" alt="Explorer's passport. Name: Heramb Chaudhari. Studying B.E. Computer Engineering, 4th year, at R.C. Patel Institute of Technology, Shirpur. CGPA 8.98. Home port: Jalgaon, Maharashtra, India. Guild: ACM Student Chapter RCPIT, Treasurer. Quests: Hacktoberfest 2023 and 2024. Visa status: open to internships and full-time roles." width="100%">
-</div>
 
 <br>
 
-Hi, I'm **Heramb**. I draw maps for ideas that don't have roads yet. Hand me a blank repo and a half-formed plan, and I'll turn it into something people can open in a browser or on a phone: a real-time chat app, a resume builder with billing, a journal that lives on the web and in your pocket, a LaTeX studio that fits in a tab.
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
 
-I'm a fourth-year Computer Engineering student at RCPIT, Shirpur. I keep the books as Treasurer of the ACM Student Chapter, I've shown up for Hacktoberfest two years running, and I spend a suspicious amount of time in the gap between *"it works"* and *"it feels right"*.
+### The Explorer
 
-**What I'm looking for:** internships and full-time **SDE**, **Full Stack** and **React / React Native** roles, at service companies and product startups alike. If you're building something with real users and a real deadline, I'd love to hear about it.
+Hi, I'm **Heramb Chaudhari** — a Computer Engineering student who enjoys turning ideas into things people can actually use.
 
-```text
+I draw maps for ideas that don't have roads yet. Give me a blank repository and a half-formed plan, and I'll turn it into something tangible: from real-time applications and AI-powered platforms to tools that solve everyday problems.
+
+Currently pursuing my fourth year of **B.E. Computer Engineering at RCPIT, Shirpur**, I enjoy working across the stack, experimenting with new technologies, and spending a suspicious amount of time in the gap between *"it works"* and *"it feels right."*
+
+**Current destination:** Internships and full-time opportunities in **SDE, Full Stack, React and React Native** development.
+
+</td>
+<td width="42%" valign="top">
+
+### Expedition Console
+
+```bash
 $ whoami
-  Heramb Chaudhari, the Explorer
+Heramb Chaudhari
+The Explorer
 
 $ cat terrain.txt
-  web       Next.js, React, Node.js, Spring Boot
-  mobile    React Native, Expo
-  desktop   Electron
-  ai        Gemini, RAG, local models with Ollama
+
+[WEB]
+Next.js · React
+Node.js · Spring Boot
+
+[MOBILE]
+React Native · Expo
+
+[DESKTOP]
+Electron
+
+[AI & CLOUD]
+Gemini · RAG
+Ollama · AWS
 
 $ cat mantra.txt
-  question everything, trust nothing.
+
+question everything,
+trust nothing.
 ```
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<details>
+<summary><b>Additional coordinates</b></summary>
+
+- Hacktoberfest participant — 2023 and 2024.
+- Treasurer, ACM Student Chapter, RCPIT.
+- Interested in building products with real users and practical impact.
+
+</details>
+
+
 
 ### Right now
 
 <div align="center">
-<img src="assets/log.svg" alt="Expedition log. Heartwave and Pomowl are being built, .NET is being learned, and I am open to internships, full-time SDE roles and collaborations. Coffee: critical, sleep: negotiable, creativity: online." width="85%">
+<img src="assets/log.svg" alt="Expedition log. Heartwave is being built, ThreeJS is being learned, and I am open to internships, full-time SDE roles and collaborations. Coffee: critical, sleep: negotiable, creativity: online." width="85%">
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%">
@@ -85,124 +174,118 @@ $ cat mantra.txt
 
 <br>
 
+<div align="center">
+
+*Unfold a card's notes for the engineering behind it.*
+
+</div>
+
 <details>
-<summary><b>Field notes: Coditor</b></summary>
+<summary><b>Coditor</b> &nbsp;·&nbsp; <i>The Code Workshop</i> &nbsp;·&nbsp; complete</summary>
 
 <br>
+
+> A browser-based coding environment for writing, running and sharing code.
 
 - **What it does:** write and run code in 10+ languages right in the browser, share snippets with the community, and unlock a Pro tier.
-- **Under the hood:** Next.js 15, Convex for the backend, the Monaco editor, Clerk for auth and LemonSqueezy for payments.
-- **Links:** [Repository](https://github.com/Heramb1221/coditor) &nbsp;&middot;&nbsp; [Live demo](https://YOUR-CODITOR-LIVE-URL)
+- **Built with:** Next.js 15, Convex, Monaco Editor, Clerk and LemonSqueezy.
 
-<!-- Screenshot: add assets/screenshots/coditor.png, then uncomment the next line.
+[Repository](https://github.com/Heramb1221/coditor) &nbsp;·&nbsp; [Live demo](https://coditor-onlinecodeeditor.vercel.app/)
+
 <img src="assets/screenshots/coditor.png" alt="Coditor screenshot" width="100%">
--->
 
 </details>
 
 <details>
-<summary><b>Field notes: Reverie</b></summary>
+<summary><b>Reverie</b> &nbsp;·&nbsp; <i>A Private World of Memories</i> &nbsp;·&nbsp; live</summary>
 
 <br>
+
+> A personal space for preserving memories, understanding emotions and revisiting the past.
 
 - **What it does:** a private emotional archive with journaling, mood tracking and analytics, AI-powered weekly reflections, time-locked memory capsules and client-side encryption, on web and mobile.
-- **Under the hood:** Next.js on the web, React Native with Expo on mobile, Express, MongoDB Atlas and Gemini. Auth works on both surfaces: HttpOnly cookies for the web, body-delivered JWTs for mobile, told apart by an `X-Mobile-Client` header.
-- **Links:** [Repository](https://github.com/Heramb1221/reverie) &nbsp;&middot;&nbsp; [Live demo](https://reverie-lyart-two.vercel.app)
+- **Built with:** Next.js, React Native, Expo, Express, MongoDB Atlas and Gemini.
+- **Architecture:** HttpOnly cookies for web authentication, body-delivered JWTs for mobile, told apart by an `X-Mobile-Client` header.
 
-<!-- Screenshot: add assets/screenshots/reverie.png, then uncomment the next line.
+[Repository](https://github.com/Heramb1221/reverie) &nbsp;·&nbsp; [Live demo](https://reverie-lyart-two.vercel.app)
+
 <img src="assets/screenshots/reverie.png" alt="Reverie screenshot" width="100%">
--->
 
 </details>
 
 <details>
-<summary><b>Field notes: Heartwave</b> (still in progress)</summary>
+<summary><b>Heartwave</b> &nbsp;·&nbsp; <i>One Room. One Rhythm.</i> &nbsp;·&nbsp; in progress</summary>
 
 <br>
+
+> Music feels different when everyone experiences the same moment.
 
 - **What it does:** rooms where everyone listens to the same YouTube track at the same moment, with playback kept in sync across clients.
-- **Under the hood:** React, Node.js and Socket.IO, with server-side dead reckoning to estimate where playback should be. Clerk for auth and Stripe for payments.
-- **Status:** I'm still building it. The sync engine is the interesting part.
-- **Links:** [Repository](https://github.com/Heramb1221/heartwave)
+- **Built with:** React, Node.js, Socket.IO, Clerk and Stripe.
+- **Core challenge:** server-side dead reckoning to estimate where playback should be.
+- **Status:** still under development. The synchronization engine is the interesting part.
 
-<!-- Screenshot: add assets/screenshots/heartwave.png, then uncomment the next line.
-<img src="assets/screenshots/heartwave.png" alt="Heartwave screenshot" width="100%">
--->
+[Repository](https://github.com/Heramb1221/heartwave)
 
 </details>
 
 <details>
-<summary><b>Field notes: LaTeX Report Studio</b></summary>
+<summary><b>LaTeX Report Studio</b> &nbsp;·&nbsp; <i>The Document Foundry</i> &nbsp;·&nbsp; complete</summary>
 
 <br>
 
-- **What it does:** a browser-based studio for writing LaTeX reports, with a Monaco editor, PDF compilation, Gemini assistance and draw.io diagram export. I built it in 14 phases as both a real tool and a portfolio centerpiece.
-- **Under the hood:** Next.js 15 App Router, MongoDB Atlas, Monaco, Gemini, and a PDF compilation service. I migrated project storage from Vercel Blob to AWS S3 myself.
-- **Links:** [Repository](https://github.com/Heramb1221/YOUR-LATEX-REPORT-STUDIO-REPO) &nbsp;&middot;&nbsp; [Live demo](https://YOUR-LATEX-REPORT-STUDIO-LIVE-URL)
+> A complete writing and compilation studio that brings technical documentation into the browser.
 
-<!-- Screenshot: add assets/screenshots/latex-report-studio.png, then uncomment the next line.
+- **What it does:** write LaTeX reports with a Monaco editor, PDF compilation, Gemini assistance and draw.io diagram export.
+- **Built with:** Next.js 15 App Router, MongoDB Atlas, Monaco, Gemini, a PDF compilation service and AWS S3.
+- **Milestone:** built in 14 phases, and I migrated project storage from Vercel Blob to AWS S3 myself.
+
+[Repository](https://github.com/Heramb1221/YOUR-LATEX-REPORT-STUDIO-REPO) &nbsp;·&nbsp; [Live demo](https://la-te-x-report-studio.vercel.app/)
+
 <img src="assets/screenshots/latex-report-studio.png" alt="LaTeX Report Studio screenshot" width="100%">
--->
 
 </details>
 
 <details>
-<summary><b>Field notes: LoomCV</b></summary>
+<summary><b>LoomCV</b> &nbsp;·&nbsp; <i>The Career Architect</i> &nbsp;·&nbsp; live</summary>
 
 <br>
+
+> Turning the resume-building process into a smarter, AI-assisted experience.
 
 - **What it does:** an AI-powered resume builder with a live preview, Stripe billing and a freemium model.
-- **Under the hood:** Next.js 15 App Router with Server Actions, React 19, Clerk, Prisma and PostgreSQL, Gemini and Stripe.
-- **The ATS Scorer:** a companion site that is deliberately separate and hosted on its own. LoomCV only links out to it. It can run on your own machine through Ollama for free, private scoring, with a premium cloud fallback gated by signed JWT capability tokens.
-- **Links:** [Repository](https://github.com/Heramb1221/LoomCV) &nbsp;&middot;&nbsp; [Live demo](https://loom-cv.vercel.app)
+- **Built with:** Next.js 15 App Router, Server Actions, React 19, Clerk, Prisma, PostgreSQL, Gemini and Stripe.
+- **Companion project:** a separately hosted ATS Scorer. It supports free, private local scoring through Ollama, with a premium cloud fallback gated by signed JWT capability tokens.
 
-<!-- Screenshot: add assets/screenshots/loomcv.png, then uncomment the next line.
+[Repository](https://github.com/Heramb1221/LoomCV) &nbsp;·&nbsp; [Live demo](https://loom-cv.vercel.app)
+
 <img src="assets/screenshots/loomcv.png" alt="LoomCV screenshot" width="100%">
--->
 
 </details>
 
 <details>
-<summary><b>Field notes: ConverseCloud</b></summary>
+<summary><b>ConverseCloud</b> &nbsp;·&nbsp; <i>Beyond Language Barriers</i> &nbsp;·&nbsp; live</summary>
 
 <br>
 
-- **What it does:** a language exchange platform with live chat, WebRTC video calling and a social friend system.
-- **Under the hood:** React 19, Node.js and MongoDB, with Stream SDK handling the managed real-time infrastructure.
-- **Links:** [Repository](https://github.com/Heramb1221/ConverseCloud) &nbsp;&middot;&nbsp; [Live demo](https://conversecloud.onrender.com)
+> A platform where conversations go beyond text and bring people closer.
 
-<!-- Screenshot: add assets/screenshots/conversecloud.png, then uncomment the next line.
+- **What it does:** a language exchange platform with live chat, WebRTC video calling and a social friend system.
+- **Built with:** React 19, Node.js, MongoDB and Stream SDK.
+
+[Repository](https://github.com/Heramb1221/ConverseCloud) &nbsp;·&nbsp; [Live demo](https://conversecloud.onrender.com)
+
 <img src="assets/screenshots/conversecloud.png" alt="ConverseCloud screenshot" width="100%">
--->
 
 </details>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<br>
 
 <div align="center">
 
-## Four terrains
-
-*The Explorer doesn't pick one landscape. Here is everything else on the map.*
+*Every expedition leaves behind a lesson. These are six of mine.*
 
 </div>
-
-| Terrain | Expeditions |
-| :-- | :-- |
-| **Web** | **[Coditor](https://github.com/Heramb1221/coditor)**, **[LoomCV](https://github.com/Heramb1221/LoomCV)**, **[ConverseCloud](https://github.com/Heramb1221/ConverseCloud)** and **LaTeX Report Studio** (above)<br>**[CombineKit](https://github.com/Heramb1221/CombineKit)**: PDF merging SaaS with freemium usage metering (Next.js 15, Clerk, MongoDB)<br>**[FuelIndeed](https://github.com/Heramb1221/FuelIndeed)**: on-demand fuel delivery with multi-role booking lifecycle (Java Spring MVC, Hibernate, MySQL)<br>**Second Serving**: food-rescue marketplace (Spring MVC)<br>**Amanuensis**: Google Keep-style notes app (React, Express, MongoDB)<br>**Velvet Pour**: scroll-driven cocktail bar landing page (GSAP)<br>**Attack on Titan tribute**: fan site (React 19, GSAP ScrollTrigger) |
-| **Mobile** | **[Reverie](https://github.com/Heramb1221/reverie)**: journaling on web and mobile (above)<br>**[Mumble Chat](https://github.com/Heramb1221/mumble-chat)** ([live](https://mumble-xi.vercel.app)): real-time chat with optimistic UI and live presence (React Native, Expo, Bun, Socket.IO, Clerk)<br>**Cat-a-log**: cat stickers and breed identification (React Native, Expo)<br>**Pomowl**: cozy focus app, in progress (React Native, Node.js) |
-| **Desktop** | **SysLens**: system monitor (Electron, React)<br>**Markowl**: Markdown note-taking app (Electron) |
-| **AI & cloud** | **CodeScout**: RAG web app (Java 21, Spring Boot, Spring AI, Next.js)<br>**CrawlChat AI**: website-crawling AI chat (Next.js 14)<br>**LeafLens**: AI plant identification (Next.js 14)<br>**CloudGate**: self-service AWS resource provisioning, built as my capstone<br>**Emitra**: serverless ESG carbon-tracking platform (AWS SAM) |
-
-<div align="center">
-
-More digging? Everything lives in [my repositories](https://github.com/Heramb1221?tab=repositories).
-
-</div>
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-<div align="center">
 
 ## Toolkit
 
@@ -295,11 +378,9 @@ More digging? Everything lives in [my repositories](https://github.com/Heramb122
 
 </div>
 
-<!-- Optional: richer stats. Turn on .github/workflows/metrics.yml (see SETUP.md), then uncomment this block.
 <div align="center">
 <img alt="GitHub metrics" src="github-metrics.svg" width="100%">
 </div>
--->
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -363,9 +444,9 @@ Head to [Dispatch](#dispatch).
 
 *Send a message in a bottle. I answer faster than my 2 a.m. commits.*
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Say_hello-f2a93b?style=for-the-badge&labelColor=0b1c2b"></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write_to_me-44c2b3?style=for-the-badge&labelColor=0b1c2b"></a>
-<a href="https://YOUR-PORTFOLIO-URL"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explorer's_Atlas-f2a93b?style=for-the-badge&labelColor=0b1c2b"></a>
+<a href="www.linkedin.com/in/heramb-chaudhari"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Say_hello-f2a93b?style=for-the-badge&labelColor=0b1c2b"></a>
+<a href="mailto:hchaudhari1221@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write_to_me-44c2b3?style=for-the-badge&labelColor=0b1c2b"></a>
+<a href="https://www.herambchaudhari.xyz/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explorer's_Atlas-f2a93b?style=for-the-badge&labelColor=0b1c2b"></a>
 <a href="https://YOUR-RESUME-LINK"><img alt="Resume" src="https://img.shields.io/badge/Resume-Read_it-44c2b3?style=for-the-badge&labelColor=0b1c2b"></a>
 
 </div>
@@ -373,12 +454,3 @@ Head to [Dispatch](#dispatch).
 <br>
 
 <img src="assets/footer.svg" alt="Mountains under a night sky with a flag on the highest peak. Thanks for dropping by the atlas. Every pin on this map started as just one more commit." width="100%">
-
-<details>
-<summary><sub>How this atlas is built</sub></summary>
-
-<br>
-
-The banner, cards, passport, expedition log, arena tiles, character sheet and footer are hand-built SVGs generated by [`scripts/build_assets.py`](scripts/build_assets.py). The contribution snake and 3D skyline are produced by the GitHub Actions workflow in [`.github/workflows`](.github/workflows), so they refresh on their own. Skill icons come from [skillicons.dev](https://skillicons.dev), badges from [shields.io](https://shields.io), and the LeetCode card from [leetcard](https://leetcard.jacoblin.cool).
-
-</details>
